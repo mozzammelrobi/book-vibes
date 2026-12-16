@@ -6,7 +6,7 @@ const bookPromise = fetch("/booksData.json").then((res) => res.json());
 
 const AllBooks = () => {
   const books = use(bookPromise);
-  console.log(books);
+  // console.log(books);
   return (
     <div className="my-10 container mx-auto">
       <h2 className="text-2xl text-center font-semibold">Books</h2>

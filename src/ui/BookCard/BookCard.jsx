@@ -1,9 +1,13 @@
 import React from "react";
 import { FaRegStar } from "react-icons/fa";
+import { Link } from "react-router";
 
-const BookCard = ({book}) => {
+const BookCard = ({ book }) => {
   return (
-    <div className="card bg-base-100 shadow-sm">
+    <Link
+      to={`/bookDetails/${book.bookId}`}
+      className="card bg-base-100 shadow-sm"
+    >
       <figure className="p-6">
         <img
           className="rounded-xl h-[250px]"
@@ -14,7 +18,10 @@ const BookCard = ({book}) => {
       <div className="card-body">
         <div className="">
           {book.tags.map((tag, index) => (
-            <p key={index} className="badge text-green-500 bg-green-100 font-bold mr-2.5">
+            <p
+              key={index}
+              className="badge text-green-500 bg-green-100 font-bold mr-2.5"
+            >
               {tag}
             </p>
           ))}
@@ -28,7 +35,7 @@ const BookCard = ({book}) => {
           </div>
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 

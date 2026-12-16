@@ -20,10 +20,10 @@ export const router = createBrowserRouter([
       },
       {
         path: "/bookDetails/:id",
-        element: <BookDetails />
-      }
+        loader: () => fetch("/booksData.json"),
+        element: <BookDetails />,
+      },
     ],
     errorElement: <ErrorPage />,
   },
- 
 ]);
