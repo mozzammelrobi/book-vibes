@@ -28,6 +28,7 @@ const BookCard = ({ book }) => {
         </div>
         <h2 className="card-title text-2xl font-bold">{book.bookName}</h2>
         <p className="text-xl font-semibold">By: {book.author}</p>
+        <p>pages:  {book.totalPages}</p>
         <div className="card-actions justify-between border-t border-dashed border-gray-300 pt-5">
           <div className="font-semibold">{book.category}</div>
           <div className="font-semibold flex items-center gap-2">
